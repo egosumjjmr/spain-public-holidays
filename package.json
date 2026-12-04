@@ -1,0 +1,25 @@
+{
+  "name": "spain-public-holidays",
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "cli": "bun run src/cli.ts",
+    "import:municipios": "bun run src/cli.ts municipios",
+    "import:geo": "bun run src/cli.ts geo",
+    "import:festivos": "bun run src/cli.ts festivos",
+    "test": "bun test",
+    "typecheck": "bun check"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "unpdf": "^2.2.3",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  }
+}
