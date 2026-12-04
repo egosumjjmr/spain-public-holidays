@@ -30,7 +30,7 @@ Las descargas se guardan en `data/cache/`. Para forzar una nueva descarga, borra
 
 ## Datos publicados (`datos/<año>/`)
 
-Para usar los festivos sin ejecutar los lectores, `bun run cli exportar 2027` vuelca la base a `datos/2027/`:
+Para usar los festivos sin ejecutar los lectores, descarga los ficheros de la [última release](https://github.com/egosumjjmr/spain-public-holidays/releases/latest) o usa los de `datos/2027/`, generados con `bun run cli exportar 2027`. Los cambios entre versiones están en [CHANGELOG.md](CHANGELOG.md).
 
 - `festivos.csv`: una fila por festivo (nacional y autonómico por comunidad, insular por isla o comarca, local por municipio, de entidad local por pedanía o núcleo), con su fuente (`fuente`, que remite a `fuentes.csv`), la norma citada (`cita`) y el fragmento literal que lo respalda (`evidencia`). Dos columnas marcan los datos a tomar con cautela:
   - `provisional = 1`: sale de la web del ayuntamiento, a la espera de la orden autonómica;

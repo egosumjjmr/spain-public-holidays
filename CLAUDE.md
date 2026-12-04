@@ -13,6 +13,7 @@ Scraper de municipios de España (INE) y sus festividades (BOE + boletines auton
 - Fiestas locales: un lector por boletín en `src/sources/locales/`, dado de alta en `registro.ts` (de ahí salen `todo`, el comando y la ayuda de la CLI). Usar las piezas de `comun.ts` (`emparejador`, fechas, `capitalizar`, `insertarLocales`) y, para relaciones por provincia, `provincial.ts`. Las correcciones hechas a mano (erratas, alias, filas a omitir) van en una `TablaRevisada`, que falla si alguna deja de aparecer en el boletín.
 - PDF sin texto legible (fuentes sin ToUnicode, anexos escaneados): `src/ocr.ts` (`ocrFilas` por filas/celdas según el PDF, `ocrPaginas` como segunda lectura para contrastar). Al cambiar cómo recorta o lee, subir `VERSION` en ese fichero (la caché del OCR no depende del código). Nunca corregir una lectura sin mirar la imagen.
 - Servidores que no envían su certificado intermedio (`www.ine.es`, algunos ayuntamientos): añadir el intermedio a `certs/` y el host a `INTERMEDIOS` en `src/http.ts`. No desactivar la verificación TLS.
+- Publicación: repo público `egosumjjmr/spain-public-holidays`. Commit y push solo cuando el usuario lo pida, a nombre de `egosumjjmr` (config local) y sin trailer de co-autoría. Antes de cada commit con datos nuevos, `bun run cli exportar 2027` para regenerar `datos/2027/`. Cada versión: entrada en `CHANGELOG.md`, etiqueta `vX.Y` y release en GitHub con los tres ficheros de `datos/<año>/` adjuntos.
 
 Default to using Bun instead of Node.js.
 
